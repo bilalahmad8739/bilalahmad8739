@@ -4,8 +4,8 @@
 <h3 align="center">Software Engineer · Full-stack Flutter Developer from Pakistan 🇵🇰</h3>
 
 <p align="center">
-I build Android apps end-to-end: clean Flutter frontends, Node.js / FastAPI backends,
-PostgreSQL databases, and real-time features like live video sessions.
+I build cross-platform apps end-to-end for Android, iOS, Web and Desktop, plus admin panels:
+clean Flutter frontends, Node.js / FastAPI backends, PostgreSQL databases, and real-time features like live video sessions.
 </p>
 
 <div align="center">
@@ -15,7 +15,8 @@ PostgreSQL databases, and real-time features like live video sessions.
 ---
 
 ### 🚀 What I Do
-- 📱 **Mobile:** Flutter & Dart, Clean Architecture, Bloc / Provider / Riverpod
+- 📱 **Apps:** Flutter & Dart for Android, iOS, Web & Desktop · Clean Architecture, Bloc / Provider / Riverpod
+- 🖥️ **Admin Panels:** Dashboards to manage users, content and live sessions
 - ⚙️ **Backend:** Node.js, FastAPI (Python), REST APIs
 - 🗄️ **Databases:** PostgreSQL, MySQL, Firebase / Firestore
 - 🎥 **Real-time:** Zoom Video SDK, Agora, push notifications
