@@ -25,7 +25,7 @@ clean Flutter frontends, Node.js / FastAPI backends, PostgreSQL databases, and r
 ### 🌟 Featured Projects
 | Project | Stack | Status |
 |---|---|---|
-| **TaalashConnect** | Flutter | 🟢 Live on Google Play |
+| **[TaalashConnect](https://talaashconnect.com/)** – report & find missing persons in Pakistan | Flutter | 🟢 [Live on Google Play](https://play.google.com/store/apps/details?id=com.talaashconnect) |
 | **ClipGet – Video Downloader** | Flutter · FastAPI · yt-dlp · Render | 🟡 Google Play (production review) |
 | **AI Prediction App** | Flutter · TensorFlow Lite | ✅ Completed |
 | **Stripe Payments** | Flutter · Stripe · Google Pay / Apple Pay | ✅ Completed |
